@@ -1,0 +1,6 @@
+Ghost Capture Engine V0.0.8.1.1 RC
+Base V0.0.8.1 Beta. Conserver le ZIP original.
+Publier via HTTPS, recharger en ligne et vérifier la version et le cache.
+Consentement par prestation. Pour le test manuel : validation de capture Automatique, déclenchement Bouton manuel.
+La révélation attend la fin de la reconnaissance et la fermeture audio. Si la fin de reconnaissance ne peut être confirmée, la révélation en attente est annulée.
+Tester sur iPhone, une prestation par ouverture. Aucun fichier audio enregistré par l’application.
