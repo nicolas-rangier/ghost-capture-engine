@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Ghost Capture Engine RC",
-  "short_name": "Ghost RC",
+  "name": "Ghost Capture Engine RC2",
+  "short_name": "Ghost RC2",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
